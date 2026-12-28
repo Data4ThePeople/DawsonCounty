@@ -1,0 +1,11 @@
+{
+  "title": "How Lexington compared before the plant closed",
+  "caption": "Percent, survey estimates for 2020 to 2024. Language is for residents age 5 and over; manufacturing is for employed residents age 16 and over.",
+  "source": "U.S. Census Bureau, American Community Survey",
+  "source_ids": [],
+  "alt": "Three sets of horizontal bars. Born outside the U.S.: Lexington 42%, Dawson County 23%, Nebraska 8%, United States 14%. Speak a language other than English at home: Lexington 69%, Dawson County 37%, Nebraska 13%, United States 22%. Workers employed in manufacturing: Lexington 43%, Dawson County 26%, Nebraska 10%, United States 10%.",
+  "width": "wide",
+  "data_through": "2024-12-31",
+  "cadence": "5-year survey",
+  "method_link": "https://github.com/Data4ThePeople/DawsonCounty/blob/main/DATASETS.md"
+}

@@ -61,5 +61,61 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/cmFEqJwz8tsCNfG6_lexington-tyson-plant-closure-hero-1680x1080.png?auto=format,compress",
     "stamp": "1778660:1791972946"
+  },
+  "images/v2/01-population.png": {
+    "id": "PcvamXLV9-elbXi_",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/PcvamXLV9-elbXi__01-population.png?auto=format,compress",
+    "stamp": "139216:1798484841"
+  },
+  "images/v2/02-hispanic-share.png": {
+    "id": "xI2anfWR5GqAQCUv",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/xI2anfWR5GqAQCUv_02-hispanic-share.png?auto=format,compress",
+    "stamp": "116933:1798484841"
+  },
+  "images/v2/03-before-the-closure.png": {
+    "id": "5AMEpkNcIrFTekL6",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/5AMEpkNcIrFTekL6_03-before-the-closure.png?auto=format,compress",
+    "stamp": "91446:1798484841"
+  },
+  "images/v2/04-tyson-beef-segment.png": {
+    "id": "g53rudbExhNPuhNy",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/g53rudbExhNPuhNy_04-tyson-beef-segment.png?auto=format,compress",
+    "stamp": "76527:1798484841"
+  },
+  "images/v2/05-cattle-herd-and-prices.png": {
+    "id": "if-KSrlIMj3qc3QD",
+    "width": 1600,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/if-KSrlIMj3qc3QD_05-cattle-herd-and-prices.png?auto=format,compress",
+    "stamp": "174937:1798484841"
+  },
+  "images/v2/06-jobs-in-county.png": {
+    "id": "tMBtFqL4cxTb08CP",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/tMBtFqL4cxTb08CP_06-jobs-in-county.png?auto=format,compress",
+    "stamp": "126412:1798484841"
+  },
+  "images/v2/07-unemployment-rate.png": {
+    "id": "qQbGKO312GKACM3o",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/qQbGKO312GKACM3o_07-unemployment-rate.png?auto=format,compress",
+    "stamp": "109097:1798484841"
+  },
+  "images/v2/08-employed-residents.png": {
+    "id": "YSdg_8_RODj940aP",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/YSdg_8_RODj940aP_08-employed-residents.png?auto=format,compress",
+    "stamp": "128205:1798484841"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "title": "Tyson’s beef business, profit or loss by fiscal year",
+  "caption": "Beef segment operating income, millions of dollars. Fiscal years end around September 30. Fiscal 2020 is as restated a year later.",
+  "source": "Tyson Foods earnings releases filed with the SEC",
+  "source_ids": [],
+  "alt": "Horizontal bar chart of Tyson's beef segment operating income by fiscal year: $1,107 million in 2019, $1,580 million in 2020, $3,240 million in 2021, $2,502 million in 2022, a loss of $91 million in 2023, a loss of $381 million in 2024 and a loss of $1,135 million in 2025. Losses are drawn as bars to the left.",
+  "width": "column",
+  "data_through": "2025-09-27",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/DawsonCounty/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Population of Lexington and Dawson County, 1940 to 2020",
+  "caption": "Residents counted in each census. City counts are shown from 1970.",
+  "source": "U.S. Census Bureau",
+  "source_ids": [],
+  "alt": "Line chart of residents counted in each census. Dawson County had 17,890 residents in 1940, 22,304 in 1980, 19,940 in 1990, 24,365 in 2000 and 24,111 in 2020. Lexington had 5,654 in 1970, 7,040 in 1980, 6,601 in 1990, 10,011 in 2000, 10,230 in 2010 and 10,348 in 2020. Dashed lines mark 1985, when the combine plant closed, and 1990, when the beef plant opened.",
+  "width": "column",
+  "data_through": "2020-04-01",
+  "cadence": "every 10 years",
+  "method_link": "https://github.com/Data4ThePeople/DawsonCounty/blob/main/DATASETS.md"
+}

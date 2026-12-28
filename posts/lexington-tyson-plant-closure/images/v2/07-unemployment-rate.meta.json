@@ -1,0 +1,11 @@
+{
+  "title": "Unemployment rate in Dawson County, Nebraska and the U.S.",
+  "caption": "Percent, monthly, not seasonally adjusted. October 2025 was not published. August 2026 is preliminary.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "Line chart of monthly unemployment rates. Dawson County's rate tracked Nebraska's near 3% through January 2026, when it was 3.4%, jumped to 16.9% in February, peaked at 20.1% in March and was 16.4% in August 2026. Nebraska was 2.8% and the United States 4.3% in August 2026. October 2025 is blank for all three.",
+  "width": "column",
+  "data_through": "2026-08-31",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/DawsonCounty/blob/main/DATASETS.md"
+}

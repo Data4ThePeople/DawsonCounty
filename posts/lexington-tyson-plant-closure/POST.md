@@ -35,7 +35,7 @@ Dawson County, Nebraska was that story, and Tyson was that employer… until Jan
 
 In other words, the good news story I was expecting from the data ending in 2024 turned into a nightmare in 2026.
 
-This is this county’s story. But it’s more than that. It’s a story of America, of immigration, and of how one decision can alter the fate of an entire community.
+This is Dawson County’s story. But it’s more than that. It’s a story of America, of immigration, and of how one decision can alter the fate of an entire community.
 
 ## Before the beef plant
 
@@ -78,13 +78,17 @@ The same study shows how rough the start was.
 
 Enough of the newcomers stayed that the town grew. The chart below shows the population of Lexington and Dawson County in each census, with the two plant dates marked.
 
-![Line chart titled "Lexington's population grew 52% between the 1990 and 2000 censuses." Dawson County had 17,890 residents in 1940, 22,304 in 1980, 19,940 in 1990, 24,365 in 2000 and 24,111 in 2020. Lexington had 5,654 in 1970, 7,040 in 1980, 6,601 in 1990, 10,011 in 2000, 10,230 in 2010 and 10,348 in 2020. Dashed lines mark 1985, when the combine plant closed, and 1990, when the beef plant opened.](images/01-population.png)
-*Lexington went from 6,601 residents in 1990 to 10,011 in 2000. Dawson County grew 22% over the same ten years. Source: U.S. Census Bureau.*
+#### Population of Lexington and Dawson County, 1940 to 2020
+
+![Line chart of residents counted in each census. Dawson County had 17,890 residents in 1940, 22,304 in 1980, 19,940 in 1990, 24,365 in 2000 and 24,111 in 2020. Lexington had 5,654 in 1970, 7,040 in 1980, 6,601 in 1990, 10,011 in 2000, 10,230 in 2010 and 10,348 in 2020. Dashed lines mark 1985, when the combine plant closed, and 1990, when the beef plant opened.](images/v2/01-population.png)
+*Residents counted in each census. City counts are shown from 1970. Lexington went from 6,601 residents in 1990 to 10,011 in 2000. Dawson County grew 22% over the same ten years. Source: U.S. Census Bureau.*
 
 The next chart shows the share of Lexington residents who reported Hispanic or Latino origin in each census, with a line where the plant opened.
 
-![Line chart titled "Lexington was 5% Hispanic before the beef plant opened and 51% ten years later." The share of Lexington residents of Hispanic or Latino origin was 5% in the April 1990 census (329 of 6,601), 51% in 2000 (5,121 of 10,011), 60% in 2010 (6,183 of 10,230) and 65% in 2020 (6,752 of 10,348). A dashed line marks November 1990, when the beef plant opened.](images/02-hispanic-share.png)
-*The 1990 census was taken seven months before the plant opened. Source: U.S. Census Bureau.*
+#### Share of Lexington residents who are Hispanic or Latino
+
+![Line chart of the share of Lexington residents of Hispanic or Latino origin. It was 5% in the April 1990 census (329 of 6,601), 51% in 2000 (5,121 of 10,011), 60% in 2010 (6,183 of 10,230) and 65% in 2020 (6,752 of 10,348). A dashed line marks November 1990, when the beef plant opened.](images/v2/02-hispanic-share.png)
+*Percent of residents who reported Hispanic or Latino origin in each census. The 1990 census was taken seven months before the plant opened. Source: U.S. Census Bureau.*
 
 Newcomers began to buy homes early. The 1997 study counted Hispanic surnames among Dawson County home buyers: 23 of 500 sales in 1992 and 50 of 518 in 1993.
 
@@ -92,8 +96,10 @@ Tyson Foods bought IBP in 2001. In the 2020-2024 census survey, about 830 Lexing
 
 The chart below compares the town with the county, the state and the country on three measures from that survey.
 
-![Three sets of horizontal bars titled "Before the closure, Lexington looked little like the rest of Nebraska." Born outside the U.S.: Lexington 42%, Dawson County 23%, Nebraska 8%, United States 14%. Speak a language other than English at home: Lexington 69%, Dawson County 37%, Nebraska 13%, United States 22%. Workers employed in manufacturing: Lexington 43%, Dawson County 26%, Nebraska 10%, United States 10%.](images/03-before-the-closure.png)
-*Survey estimates for 2020 to 2024. Lexington's shares are within about 4 to 6 points either way. Source: U.S. Census Bureau, American Community Survey.*
+#### How Lexington compared before the plant closed
+
+![Three sets of horizontal bars. Born outside the U.S.: Lexington 42%, Dawson County 23%, Nebraska 8%, United States 14%. Speak a language other than English at home: Lexington 69%, Dawson County 37%, Nebraska 13%, United States 22%. Workers employed in manufacturing: Lexington 43%, Dawson County 26%, Nebraska 10%, United States 10%.](images/v2/03-before-the-closure.png)
+*Language is for residents age 5 and over; manufacturing is for employed residents age 16 and over. Survey estimates for 2020 to 2024. Lexington's shares are within about 4 to 6 points either way. Source: U.S. Census Bureau, American Community Survey.*
 
 About 57% of Lexington households owned their home. The median renter household in Dawson County made $59,031, the number that put the county near the top of our map. School officials [told the Associated Press](https://www.yahoo.com/news/articles/takeaways-aps-report-beef-plant-175753906.html) that nearly half of Lexington's students had a parent who worked at the plant.
 
@@ -107,13 +113,17 @@ The release did not say why Lexington was chosen, and we found no statement from
 
 Tyson's own financial reports show a beef business that had been losing money. The chart below shows the profit or loss Tyson reported for its beef segment in each fiscal year.
 
-![Horizontal bar chart titled "Tyson's beef business went from a $3.2 billion profit in 2021 to a $1.1 billion loss in 2025." Beef segment operating income by fiscal year: $1,107 million in 2019, $1,580 million in 2020, $3,240 million in 2021, $2,502 million in 2022, a loss of $91 million in 2023, a loss of $381 million in 2024 and a loss of $1,135 million in 2025. Losses are drawn as bars to the left.](images/04-tyson-beef-segment.png)
-*The fiscal 2025 loss includes legal costs and write-offs. Without them, Tyson puts the loss at $426 million. The figures cover every Tyson beef plant, not Lexington alone. Source: Tyson Foods earnings releases filed with the SEC.*
+#### Tyson’s beef business, profit or loss by fiscal year
+
+![Horizontal bar chart of Tyson's beef segment operating income by fiscal year: $1,107 million in 2019, $1,580 million in 2020, $3,240 million in 2021, $2,502 million in 2022, a loss of $91 million in 2023, a loss of $381 million in 2024 and a loss of $1,135 million in 2025. Losses are drawn as bars to the left.](images/v2/04-tyson-beef-segment.png)
+*Beef segment operating income, millions of dollars. Fiscal years end around September 30. Fiscal 2020 is as restated a year later. The fiscal 2025 loss includes legal costs and write-offs. Without them, Tyson puts the loss at $426 million. The figures cover every Tyson beef plant, not Lexington alone. Source: Tyson Foods earnings releases filed with the SEC.*
 
 Tyson later tied the closure to the supply of cattle. On a [February 2026 call with investors](https://www.fool.com/earnings/call-transcripts/2026/02/02/tyson-foods-tsn-q1-2026-earnings-call-transcript/), an executive said the Lexington closure and a shift cut at its Amarillo, Texas, plant were "in response to the ongoing challenges of a tighter U.S. cattle supply." The chart below, from U.S. Department of Agriculture data, has the size of the U.S. cattle herd on the left and the price paid for cattle on the right.
 
-![Two line charts titled "The U.S. cattle herd is the smallest since 1951, and cattle prices rose 86% in six years." Left: all cattle and calves in the U.S. on January 1 peaked at 132.0 million in 1975 and stood at 86.2 million in 2026. Right: the price paid to producers for steers and heifers was $125 per 100 pounds in January 2020, $233 in January 2026 and $258 in June 2026. Tyson's fiscal years 2024 and 2025 are shaded.](images/05-cattle-herd-and-prices.png)
-*Prices are not adjusted for inflation. Source: USDA National Agricultural Statistics Service.*
+#### Fewer cattle, costlier cattle
+
+![Two line charts. Left: all cattle and calves in the U.S. on January 1 peaked at 132.0 million in 1975 and stood at 86.2 million in 2026. Right: the price paid to producers for steers and heifers was $125 per 100 pounds in January 2020, $233 in January 2026 and $258 in June 2026. Tyson's fiscal years 2024 and 2025 are shaded.](images/v2/05-cattle-herd-and-prices.png)
+*Cattle counted on January 1 of each year; prices are monthly. Prices are not adjusted for inflation. Source: USDA National Agricultural Statistics Service.*
 
 A beef plant buys cattle and sells beef. This chart shows only the buying side, so it does not explain Tyson's losses. It does show that the kind of cattle beef plants buy cost 86% more in January 2026, the month the plant closed, than six years earlier.
 
@@ -125,18 +135,24 @@ The layoff notice covered 3,212 positions, with work ending on or around January
 
 The chart below shows a federal count of the jobs located in Dawson County since 2014.
 
-![Line chart titled "Dawson County had 3,997 manufacturing jobs in March 2025 and 677 a year later." All jobs located in Dawson County went from 11,868 in March 2025 to 8,121 in March 2026. Private jobs went from 9,444 to 5,673. Manufacturing jobs went from 3,997 to 677. All three lines are nearly flat from 2014 through 2025 and then drop sharply.](images/06-jobs-in-county.png)
-*Manufacturing jobs fell 83% in a year and private jobs fell 40%. Manufacturing here is every manufacturer in the county. Source: U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages.*
+#### Jobs located in Dawson County, 2014 to 2026
+
+![Line chart of jobs located in Dawson County. All jobs went from 11,868 in March 2025 to 8,121 in March 2026. Private jobs went from 9,444 to 5,673. Manufacturing jobs went from 3,997 to 677. All three lines are nearly flat from 2014 through 2025 and then drop sharply.](images/v2/06-jobs-in-county.png)
+*Jobs by month, January 2014 to March 2026. Labeled points are March 2025 and March 2026. Manufacturing jobs fell 83% in a year and private jobs fell 40%. Manufacturing here is every manufacturer in the county. Source: U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages.*
 
 The next chart shows the unemployment rate among people who live in the county, beside Nebraska's and the country's.
 
-![Line chart titled "Dawson County's unemployment rate went from 3.4% to 16.9% in one month." The county's rate tracked Nebraska's near 3% through January 2026, jumped to 16.9% in February, peaked at 20.1% in March and was 16.4% in August 2026. Nebraska was 2.8% and the United States 4.3% in August 2026. October 2025 is blank for all three.](images/07-unemployment-rate.png)
-*County figures are estimates from a model, not a direct count. October 2025 was not published. Source: U.S. Bureau of Labor Statistics.*
+#### Unemployment rate in Dawson County, Nebraska and the U.S.
+
+![Line chart of monthly unemployment rates. Dawson County's rate tracked Nebraska's near 3% through January 2026, when it was 3.4%, jumped to 16.9% in February, peaked at 20.1% in March and was 16.4% in August 2026. Nebraska was 2.8% and the United States 4.3% in August 2026. October 2025 is blank for all three.](images/v2/07-unemployment-rate.png)
+*Percent, monthly, not seasonally adjusted. August 2026 is preliminary. County figures are estimates from a model, not a direct count. October 2025 was not published. Source: U.S. Bureau of Labor Statistics.*
 
 The rate has come down from its peak, but someone who moves away or stops looking for work no longer counts as unemployed. The last chart shows the number of county residents with a job, and the number working or looking for work.
 
-![Line chart titled "Dawson County has 25% fewer employed residents than a year ago." Employed residents of Dawson County fell from 13,292 in August 2025 to 9,941 in August 2026. The labor force fell from 13,658 to 11,897. Both lines drop sharply after the plant closed on January 20, 2026.](images/08-employed-residents.png)
-*Estimates from a model; August 2026 is preliminary. Source: U.S. Bureau of Labor Statistics.*
+#### Dawson County residents working or looking for work
+
+![Line chart of Dawson County residents, January 2024 to August 2026. Employed residents fell from 13,292 in August 2025 to 9,941 in August 2026. The labor force fell from 13,658 to 11,897. Both lines drop sharply after the plant closed on January 20, 2026. The axis starts at 8,000.](images/v2/08-employed-residents.png)
+*Estimates from a model; August 2026 is preliminary. The axis starts at 8,000. Source: U.S. Bureau of Labor Statistics.*
 
 There are 3,351 fewer Dawson County residents with a job than a year ago. The county's labor force, the residents who are working or looking for work, fell by 1,761 people, or 13%. We have written often about [labor force decline](https://www.data4thepeople.com/p/five-takeaways-labor-force-decline) as a vital measure of a community's economic health.
 
@@ -144,7 +160,7 @@ Lexington's school enrollment fell from 3,172 to 2,877 this fall, a drop of 9.3%
 
 In April the city council authorized a deal to take over Tyson's wastewater plant and nearby farmland. As of October 1, the plant itself still sat empty.
 
-::: divider
+::: spacer 20px
 
 ## How we found this story
 
@@ -183,4 +199,4 @@ The data, code and charts behind this story are on [GitHub](https://github.com/D
 
 ::: spacer 20px
 
-*Top photo: the Lexington water tower, by [Tony Webster](https://commons.wikimedia.org/wiki/File:City_of_Lexington,_Nebraska_-_Water_Tower_(46537540401).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+<em>Top photo: the Lexington water tower, by [Tony Webster](https://commons.wikimedia.org/wiki/File:City_of_Lexington,_Nebraska_-_Water_Tower_%2846537540401%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).</em>

@@ -1,0 +1,11 @@
+{
+  "title": "Dawson County residents working or looking for work",
+  "caption": "Residents, monthly, not seasonally adjusted. The axis starts at 8,000. October 2025 was not published.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "Line chart of Dawson County residents, January 2024 to August 2026. Employed residents fell from 13,292 in August 2025 to 9,941 in August 2026. The labor force fell from 13,658 to 11,897. Both lines drop sharply after the plant closed on January 20, 2026. The axis starts at 8,000.",
+  "width": "column",
+  "data_through": "2026-08-31",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/DawsonCounty/blob/main/DATASETS.md"
+}

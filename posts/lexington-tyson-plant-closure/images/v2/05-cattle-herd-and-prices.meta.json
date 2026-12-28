@@ -1,0 +1,11 @@
+{
+  "title": "Fewer cattle, costlier cattle",
+  "caption": "Cattle counted on January 1 of each year; prices are monthly and not adjusted for inflation.",
+  "source": "USDA National Agricultural Statistics Service",
+  "source_ids": [],
+  "alt": "Two line charts. Left: all cattle and calves in the U.S. on January 1 peaked at 132.0 million in 1975 and stood at 86.2 million in 2026. Right: the price paid to producers for steers and heifers was $125 per 100 pounds in January 2020, $233 in January 2026 and $258 in June 2026. Tyson's fiscal years 2024 and 2025 are shaded.",
+  "width": "wide",
+  "data_through": "2026-08-01",
+  "cadence": "yearly and monthly",
+  "method_link": "https://github.com/Data4ThePeople/DawsonCounty/blob/main/DATASETS.md"
+}

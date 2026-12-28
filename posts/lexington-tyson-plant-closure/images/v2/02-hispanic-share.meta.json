@@ -1,0 +1,11 @@
+{
+  "title": "Share of Lexington residents who are Hispanic or Latino",
+  "caption": "Percent of residents who reported Hispanic or Latino origin in each census.",
+  "source": "U.S. Census Bureau",
+  "source_ids": [],
+  "alt": "Line chart of the share of Lexington residents of Hispanic or Latino origin. It was 5% in the April 1990 census (329 of 6,601), 51% in 2000 (5,121 of 10,011), 60% in 2010 (6,183 of 10,230) and 65% in 2020 (6,752 of 10,348). A dashed line marks November 1990, when the beef plant opened.",
+  "width": "column",
+  "data_through": "2020-04-01",
+  "cadence": "every 10 years",
+  "method_link": "https://github.com/Data4ThePeople/DawsonCounty/blob/main/DATASETS.md"
+}
