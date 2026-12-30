@@ -39,6 +39,8 @@ This is Dawson County’s story. But it’s more than that. It’s a story of Am
 
 ## Before the beef plant
 
+::: spacer 5px
+
 Lexington is the county seat of Dawson County and its largest town. It began as Plum Creek, a stage and Pony Express stop on the south side of the Platte River. The Union Pacific Railroad came through in 1866, and the settlement moved north of the river to meet it. The county was organized in 1871, the town was laid out in 1873, and in 1889 residents voted to rename it Lexington.
 
 In 1975, Sperry New Holland opened a factory there to build combines. By 1981 it employed about 900 people, [according to Nebraska Public Media](https://nebraskapublicmedia.org/en/news/news-articles/as-tyson-closure-looms-lexington-prepares-for-a-future-without-the-citys-largest-employer/).
@@ -46,6 +48,8 @@ In 1975, Sperry New Holland opened a factory there to build combines. By 1981 it
 The factory closed in 1985, during the farm crisis. The Nebraska State Historical Society [puts the loss](https://web.archive.org/web/20250917025100/https://history.nebraska.gov/how-a-lexington-meatpacking-plant-changed-nebraska/) at 940 jobs and a payroll of more than $16 million. Lexington had 7,040 residents in the 1980 census and 6,601 in 1990, a drop of 6%. Dawson County lost 11% of its people over the same ten years.
 
 ## A plant too big for the town
+
+::: spacer 5px
 
 In November 1988, Nebraska Gov. Kay Orr announced that the beef packer IBP would buy the empty combine factory and turn it into a beef plant. The company projected 1,200 to 1,300 workers and a payroll of $24 million a year. It began slaughtering cattle on November 8, 1990.
 
@@ -67,6 +71,8 @@ We reported a national version of this in August, in [The Men Who Vanished](http
 
 ## Hard first years
 
+::: spacer 5px
+
 The same study shows how rough the start was.
 
 - **Few people stayed.** Over the plant's first 21 months, turnover totaled 250% against a workforce of about 2,000. In less than two years IBP hired and let go a number of workers equal to 76% of Lexington's 1990 population. Most of them quit. Of the 1,200 who left in the first nine months, 12% were fired.
@@ -75,6 +81,8 @@ The same study shows how rough the start was.
 - **The schools filled up.** Enrollment went from 1,558 students in May 1990 to more than 2,238 by the end of the 1995 school year, an increase of 44%.
 
 ## The town that came out the other side
+
+::: spacer 5px
 
 Enough of the newcomers stayed that the town grew. The chart below shows the population of Lexington and Dawson County in each census, with the two plant dates marked.
 
@@ -107,6 +115,8 @@ The plant's 3,212 positions were equal to about 27% of all the jobs located in D
 
 ## Why Tyson closed the plant
 
+::: spacer 5px
+
 On November 21, 2025, Tyson [announced](https://www.sec.gov/Archives/edgar/data/100493/000010049325000105/pressreleasedated112125.htm) it would "end operations at its Lexington, Nebraska, beef facility." The release gave one reason. The changes were "designed to right size its beef business and position it for long-term success."
 
 The release did not say why Lexington was chosen, and we found no statement from Tyson that does. Nebraska Gov. Jim Pillen [said](https://ruralradio.com/rrn/news/state-hunts-way-forward-after-nebraska-got-butts-kicked-by-tyson-plant-closure/) he was told that a key factor was the age of a plant first built to make farm machinery. That is the governor's account of what he was told. He also said Tyson did not ask the state for incentives to stay.
@@ -130,6 +140,8 @@ A beef plant buys cattle and sells beef. This chart shows only the buying side, 
 In August 2026 Tyson said it would also end operations at its beef plant in Joslin, Illinois, citing "one of the most historic cattle shortages the country has ever experienced."
 
 ## What happened next
+
+::: spacer 5px
 
 The layoff notice covered 3,212 positions, with work ending on or around January 20, 2026. Tyson [kept about 290 people on](https://dol.nebraska.gov/webdocs/getfile/7eb5ba08-b9ba-461f-8559-5a162f9fa4dd) to wind the plant down. The last of them left on July 24.
 
@@ -164,6 +176,8 @@ In April the city council authorized a deal to take over Tyson's wastewater plan
 
 ## How we found this story
 
+::: spacer 5px
+
 That is the story of Dawson County.
 
 Rather than belabor the obvious, here are two points in brief:
@@ -182,6 +196,8 @@ So, to the journalists out there who are wary of AI: sit with this question. Is 
 ::: divider
 
 ## What this does not tell you
+
+::: spacer 5px
 
 - **Where the workers went.** No public data yet shows who left Dawson County or where they went. The first Census Bureau population estimate that could show it is due in 2027.
 - **Why Tyson chose Lexington.** Tyson has not said. Its financial reports cover all of its beef plants together.
